@@ -1,1 +1,0 @@
-Please write me a direct message. Because with your options I cant write to you directly. I want you ask you to sell me your name address in keybase for our team
